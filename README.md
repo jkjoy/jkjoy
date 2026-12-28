@@ -20,9 +20,9 @@
 
 ## Blog Update 📒
 <!-- BLOG-POST-LIST:START -->
+- [又去了一趟香港](https://www.imsun.pw/archive/went-to-hong-kong-again)
 - [有一天](https://www.imsun.pw/archive/one-day)
 - [南宁之行](https://www.imsun.pw/archive/trip-to-nanning)
 - [一些碎碎念](https://www.imsun.pw/archive/some-rambling-thoughts)
 - [欢迎来到我的新博客](https://www.imsun.pw/archive/welcome-to-your-new-blog)
-- [下定决心减肥](https://www.imsun.pw/archive/determined-to-lose-weight)
 <!-- BLOG-POST-LIST:END -->
